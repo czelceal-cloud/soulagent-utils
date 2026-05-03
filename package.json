@@ -1,0 +1,1 @@
+{"name":"@soulagent/utils","version":"0.1.0","description":"Common utility functions for JavaScript/TypeScript","main":"dist/index.js","types":"dist/index.d.ts","scripts":{"build":"tsc"},"keywords":["utils","helpers","utilities","lodash-like"],"author":"SoulAgent Team","license":"MIT","devDependencies":{"typescript":"^5.0.0"}}
